@@ -1,0 +1,9 @@
+.nav-link{
+    border-radius:8px;
+    transition:.3s;
+}
+
+.nav-link:hover{
+    background:#5d769b;
+    color:rgba(255, 255, 255, 0.863) !important;
+}
