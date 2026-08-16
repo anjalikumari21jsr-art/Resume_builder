@@ -1,0 +1,272 @@
+/* =========================================
+   AUTH PAGE
+========================================= */
+
+.auth-container {
+  min-height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  padding: 40px 20px;
+
+  background: linear-gradient(
+    135deg,
+    #e7e3df,
+    #d5cec8
+  );
+}
+
+
+/* =========================================
+   AUTH CARD
+========================================= */
+
+.auth-card {
+  width: 100%;
+  max-width: 480px;
+
+  background: #f8f6f3;
+
+  padding: 40px;
+
+  border-radius: 18px;
+
+  border: 1px solid #d1c7bf;
+
+  box-shadow:
+    0 12px 35px rgba(62, 54, 48, 0.18);
+}
+
+
+/* =========================================
+   AUTH HEADING
+========================================= */
+
+.auth-card h2 {
+  color: #3b2f2a;
+  font-size: 32px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 28px !important;
+
+  /* Highlight */
+  background: #d8cec5;
+  padding: 12px 18px;
+  border-radius: 10px;
+
+  border-left: 5px solid #4b372d;
+
+  box-shadow: 0 4px 10px rgba(59, 47, 42, 0.12);
+}
+
+
+/* =========================================
+   LABELS
+========================================= */
+
+.auth-card .form-label {
+  display: block;
+
+  color: #514943;
+
+  font-weight: 600;
+
+  margin-bottom: 8px;
+}
+
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.auth-card .form-control {
+  width: 100%;
+
+  min-height: 46px;
+
+  padding: 10px 14px;
+
+  border: 1px solid #cfc6be;
+
+  border-radius: 8px;
+
+  background: #ffffff;
+
+  color: #403a36;
+
+  font-size: 15px;
+
+  box-sizing: border-box;
+
+  transition: all 0.2s ease;
+}
+
+
+.auth-card .form-control::placeholder {
+  color: #8b8179;
+}
+
+
+.auth-card .form-control:focus {
+  border-color: #8b7667;
+
+  box-shadow:
+    0 0 0 3px rgba(139, 118, 103, 0.15);
+
+  outline: none;
+}
+
+
+/* =========================================
+   INVALID INPUT
+========================================= */
+
+.auth-card .form-control.is-invalid {
+  border-color: #b45d50;
+
+  background-image: none;
+}
+
+
+.auth-card .form-control.is-invalid:focus {
+  border-color: #a84f43;
+
+  box-shadow:
+    0 0 0 3px rgba(180, 93, 80, 0.12);
+}
+
+
+/* =========================================
+   VALID INPUT
+========================================= */
+
+.auth-card .form-control.is-valid {
+  border-color: #72866e;
+
+  background-image: none;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.auth-card .invalid-feedback {
+  display: block;
+
+  color: #a34f45;
+
+  font-size: 13px;
+
+  margin-top: 6px;
+}
+
+
+/* =========================================
+   LOGIN / REGISTER BUTTON
+========================================= */
+
+.auth-btn {
+  min-height: 46px;
+
+  border: none;
+
+  border-radius: 8px;
+
+  background: #6f6259;
+
+  color: #ffffff;
+
+  font-size: 16px;
+
+  font-weight: 600;
+
+  transition: all 0.25s ease;
+}
+
+
+.auth-btn:hover {
+  background: #554b45;
+
+  color: #ffffff;
+
+  transform: translateY(-1px);
+
+  box-shadow:
+    0 5px 14px rgba(67, 57, 50, 0.2);
+}
+
+
+.auth-btn:active {
+  transform: translateY(0);
+}
+
+
+/* =========================================
+   LINKS
+========================================= */
+
+.auth-card .btn-link {
+  color: #756052;
+
+  font-weight: 600;
+
+  text-decoration: none;
+
+  padding: 0;
+}
+
+
+.auth-card .btn-link:hover {
+  color: #4f443d;
+
+  text-decoration: underline;
+}
+
+
+/* =========================================
+   REMEMBER ME
+========================================= */
+
+.auth-card .form-check-input {
+  border-color: #a99d94;
+}
+
+
+.auth-card .form-check-input:checked {
+  background-color: #6f6259;
+
+  border-color: #6f6259;
+}
+
+
+.auth-card .form-check-label {
+  color: #665d57;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 576px) {
+
+  .auth-container {
+    padding: 25px 15px;
+  }
+
+  .auth-card {
+    padding: 28px 22px;
+
+    border-radius: 14px;
+  }
+
+  .auth-card h2 {
+    font-size: 27px;
+  }
+
+}

@@ -1,9 +1,239 @@
-.nav-link{
-    border-radius:8px;
-    transition:.3s;
+/* ==========================================
+   DASHBOARD SIDEBAR
+   GREY + BROWNISH THEME
+========================================== */
+
+.sidebar {
+  position: fixed;
+  top: 70px;
+  left: 0;
+
+  width: 250px;
+  height: calc(100vh - 70px);
+
+  background: linear-gradient(
+    180deg,
+    #45413e 0%,
+    #514a45 55%,
+    #3b3835 100%
+  );
+
+  color: #eee8e1;
+
+  z-index: 1000;
+
+  overflow: hidden;
+
+  box-shadow: 4px 0 20px rgba(55, 47, 41, 0.18);
+
+
+  transition: all 0.3s ease;
 }
 
-.nav-link:hover{
-    background:#5d769b;
-    color:rgba(255, 255, 255, 0.863) !important;
+
+/* ==========================================
+   INNER
+========================================== */
+
+.sidebar-inner {
+  padding: 18px 12px;
+}
+
+.sidebar-menu {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.sidebar-link {
+  padding: 9px 13px;
+  margin: 0;
+}
+
+
+/* ==========================================
+   TITLE
+========================================== */
+
+.sidebar-title {
+  text-align: center;
+
+  color: #f1ebe5;
+
+  font-size: 18px;
+
+  font-weight: 700;
+
+  letter-spacing: 0.4px;
+
+  padding-bottom: 18px;
+
+  margin-bottom: 10px;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+
+/* ==========================================
+   MENU
+========================================== */
+
+.sidebar-menu {
+  display: flex;
+
+  flex-direction: column;
+
+  gap: 5px;
+}
+
+
+/* ==========================================
+   NAVIGATION LINK
+========================================== */
+
+.sidebar-link {
+  display: flex;
+
+  align-items: center;
+
+  gap: 13px;
+
+  width: 100%;
+
+  padding: 11px 13px;
+
+  color: #d8d0c8;
+
+  text-decoration: none;
+
+  border-radius: 10px;
+
+  font-size: 14px;
+
+  font-weight: 500;
+
+  transition:
+    background 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+
+/* Icon */
+
+.sidebar-link span:first-child {
+  width: 24px;
+
+  min-width: 24px;
+
+  text-align: center;
+
+  font-size: 17px;
+}
+
+
+/* ==========================================
+   HOVER
+========================================== */
+
+.sidebar-link:hover {
+  background: #625850;
+
+  color: #ffffff;
+
+  transform: translateX(3px);
+
+  text-decoration: none;
+}
+
+
+/* ==========================================
+   ACTIVE LINK
+========================================== */
+
+.sidebar-link.active {
+
+  background: linear-gradient(
+    90deg,
+    #78685b,
+    #695b51
+  );
+
+  color: #ffffff;
+
+  font-weight: 600;
+
+  box-shadow:
+    inset 3px 0 0 #d9b99b,
+    0 5px 12px rgba(38, 30, 25, 0.16);
+}
+
+
+/* Active icon */
+
+.sidebar-link.active span:first-child {
+  transform: scale(1.08);
+}
+
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.sidebar-section {
+
+  color: #a99d93;
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: 1.3px;
+
+  margin-top: 18px;
+
+  margin-bottom: 5px;
+
+  padding: 5px 13px;
+}
+
+
+/* ==========================================
+   SCROLLBAR
+========================================== */
+
+.sidebar::-webkit-scrollbar {
+  width: 5px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+  background: #3a3734;
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+  background: #75665b;
+
+  border-radius: 10px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+  background: #927d6c;
+}
+
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+
+@media (max-width: 768px) {
+
+  .sidebar {
+    width: 220px;
+  }
+
+  .sidebar-link {
+    font-size: 13px;
+  }
+
 }

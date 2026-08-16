@@ -5,12 +5,17 @@ function Sidebar() {
   return (
 
     <div
-      className="bg-dark text-white position-fixed"
+      className="dashboard-sidebar"
       style={{
         width: "250px",
-        height: "100vh",
+        height: "calc(100vh - 70px)",
         top: "70px",
         left: 0,
+        overflowY: "auto",
+        overflowX: "hidden",
+        position: "fixed",
+        background: "#403b38",
+        color: "#fff",
       }}
     >
 
@@ -36,7 +41,13 @@ function Sidebar() {
           📁 My Resumes
         </NavLink>
 
-        <NavLink className="nav-link text-white mb-2" to="/dashboard/jobs">
+        <hr />
+
+        <small className="text-uppercase text-muted">
+          Jobs
+        </small>
+
+        <NavLink className="nav-link text-white mb-2 mt-2" to="/dashboard/jobs">
           💼 Job Listings
         </NavLink>
 
@@ -52,7 +63,13 @@ function Sidebar() {
           ❤️ Saved Jobs
         </NavLink>
 
-        <NavLink className="nav-link text-white mb-2" to="/dashboard/ai">
+        <hr />
+
+        <small className="text-uppercase text-muted">
+          AI Tools
+        </small>
+
+        <NavLink className="nav-link text-white mb-2 mt-2" to="/dashboard/ai">
           🤖 AI Resume Assistant
         </NavLink>
 
@@ -69,7 +86,6 @@ function Sidebar() {
     </div>
 
   );
-
 }
 
 export default Sidebar;
